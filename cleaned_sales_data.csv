@@ -1,0 +1,610 @@
+OrderID,OrderDate,Region,Category,Product,Channel,CustomerID,Quantity,UnitPrice,UnitCost,DiscountPct
+SO-1021,2025-01-01,North,Stationery,Notebook 5-pack,Online,C079,2,18,7,0.0
+SO-1040,2025-01-02,West,Stationery,Notebook 5-pack,Online,C081,5,18,7,0.0
+SO-1028,2025-01-02,North,Stationery,Pen Set Deluxe,Online,C139,4,35,14,0.0
+SO-1022,2025-01-02,West,Electronics,Wireless Earbuds,Online,C125,3,120,60,0.0
+SO-1008,2025-01-03,East,Electronics,Laptop Pro 14,Partner,C060,1,1200,840,0.0
+SO-1030,2025-01-04,South,Electronics,Wireless Earbuds,Online,C014,2,120,60,0.15
+SO-1016,2025-01-05,East,Stationery,Notebook 5-pack,Online,C153,10,18,7,0.05
+SO-1038,2025-01-06,North,Electronics,Laptop Pro 14,Online,C153,3,1200,840,0.0
+SO-1035,2025-01-06,North,Electronics,Smart Watch,Retail Store,C117,2,250,150,0.0
+SO-1032,2025-01-07,North,Electronics,Wireless Earbuds,Online,C119,2,120,60,0.0
+SO-1027,2025-01-08,North,Furniture,Bookshelf,Retail Store,C059,1,160,95,0.0
+SO-1005,2025-01-09,North,Electronics,Wireless Earbuds,Online,C092,1,120,60,0.0
+SO-1024,2025-01-09,South,Furniture,Bookshelf,Online,C139,3,160,95,0.15
+SO-1014,2025-01-09,East,Electronics,Wireless Earbuds,Retail Store,C110,3,120,60,0.1
+SO-1013,2025-01-11,South,Electronics,Wireless Earbuds,Partner,C118,2,120,60,0.0
+SO-1015,2025-01-13,East,Electronics,Smart Watch,Online,C013,1,250,150,0.0
+SO-1009,2025-01-13,North,Electronics,Wireless Earbuds,Online,C172,1,120,60,0.0
+SO-1036,2025-01-14,North,Stationery,Notebook 5-pack,Online,C015,10,18,7,0.1
+SO-1004,2025-01-15,East,Furniture,Bookshelf,Online,C109,1,160,95,0.0
+SO-1011,2025-01-15,North,Electronics,Smart Watch,Online,C015,3,250,150,0.0
+SO-1026,2025-01-17,North,Furniture,Ergonomic Chair,Online,C151,1,320,190,0.1
+SO-1017,2025-01-17,West,Electronics,Wireless Earbuds,Online,C030,3,120,60,0.15
+SO-1018,2025-01-18,North,Stationery,Notebook 5-pack,Online,C117,5,18,7,0.0
+SO-1007,2025-01-18,West,Electronics,Smart Watch,Online,C050,3,250,150,0.15
+SO-1006,2025-01-20,East,Electronics,Wireless Earbuds,Retail Store,C097,1,120,60,0.0
+SO-1003,2025-01-20,East,Electronics,Laptop Pro 14,Retail Store,C108,1,1200,840,0.0
+SO-1031,2025-01-21,South,Stationery,Pen Set Deluxe,Online,C028,2,35,14,0.0
+SO-1001,2025-01-21,North,Electronics,Wireless Earbuds,Online,C027,1,120,60,0.15
+SO-1039,2025-01-22,West,Stationery,Pen Set Deluxe,Retail Store,C149,2,35,14,0.1
+SO-1025,2025-01-23,South,Electronics,Wireless Earbuds,Retail Store,C096,1,120,60,0.05
+SO-1010,2025-01-23,East,Stationery,Pen Set Deluxe,Online,C063,2,35,14,0.0
+SO-1029,2025-01-24,North,Stationery,Pen Set Deluxe,Online,C105,10,35,14,0.0
+SO-1002,2025-01-24,North,Stationery,Pen Set Deluxe,Online,C060,10,35,14,0.1
+SO-1037,2025-01-24,North,Furniture,Bookshelf,Retail Store,C129,1,160,95,0.1
+SO-1019,2025-01-24,East,Stationery,Pen Set Deluxe,Online,C161,4,35,14,0.0
+SO-1023,2025-01-25,North,Furniture,Bookshelf,Online,C141,1,160,95,0.0
+SO-1034,2025-01-25,South,Stationery,Pen Set Deluxe,Online,C103,10,35,14,0.0
+SO-1012,2025-01-27,South,Electronics,Laptop Pro 14,Online,C146,1,1200,840,0.15
+SO-1020,2025-01-27,North,Stationery,Notebook 5-pack,Retail Store,C139,4,18,7,0.1
+SO-1033,2025-01-28,North,Stationery,Pen Set Deluxe,Partner,C004,2,35,14,0.0
+SO-1056,2025-02-01,North,Stationery,Notebook 5-pack,Online,C072,5,18,7,0.0
+SO-1078,2025-02-01,West,Stationery,Pen Set Deluxe,Partner,C108,10,35,14,0.1
+SO-1053,2025-02-01,East,Electronics,Wireless Earbuds,Online,C172,1,120,60,0.15
+SO-1049,2025-02-03,East,Stationery,Pen Set Deluxe,Partner,C150,4,35,14,0.1
+SO-1050,2025-02-05,South,Furniture,Ergonomic Chair,Partner,C011,1,320,190,0.0
+SO-1071,2025-02-05,West,Stationery,Notebook 5-pack,Partner,C157,5,18,7,0.15
+SO-1075,2025-02-05,East,Electronics,Wireless Earbuds,Retail Store,C017,2,120,60,0.05
+SO-1045,2025-02-05,East,Electronics,Wireless Earbuds,Online,C073,1,120,60,0.1
+SO-1066,2025-02-06,North,Stationery,Notebook 5-pack,Partner,C061,5,18,7,0.15
+SO-1046,2025-02-07,East,Stationery,Notebook 5-pack,Online,C014,5,18,7,0.0
+SO-1051,2025-02-07,South,Stationery,Notebook 5-pack,Retail Store,C105,2,18,7,0.1
+SO-1063,2025-02-07,East,Furniture,Ergonomic Chair,Partner,C158,2,320,190,0.1
+SO-1055,2025-02-08,South,Electronics,Wireless Earbuds,Partner,C059,2,120,60,0.0
+SO-1070,2025-02-08,South,Electronics,Wireless Earbuds,Retail Store,C032,3,120,60,0.05
+SO-1048,2025-02-09,East,Electronics,Wireless Earbuds,Online,C003,2,120,60,0.0
+SO-1073,2025-02-09,East,Stationery,Notebook 5-pack,Retail Store,C161,5,18,7,0.0
+SO-1074,2025-02-09,North,Furniture,Ergonomic Chair,Online,C139,1,320,190,0.0
+SO-1041,2025-02-09,South,Furniture,Ergonomic Chair,Partner,C019,1,320,190,0.0
+SO-1044,2025-02-10,East,Stationery,Notebook 5-pack,Retail Store,C170,2,18,7,0.0
+SO-1067,2025-02-10,North,Electronics,Wireless Earbuds,Online,C122,1,120,60,0.1
+SO-1064,2025-02-10,South,Furniture,Ergonomic Chair,Online,C149,1,320,190,0.1
+SO-1062,2025-02-10,South,Furniture,Standing Desk,Retail Store,C142,2,540,330,0.0
+SO-1061,2025-02-12,East,Furniture,Ergonomic Chair,Retail Store,C032,1,320,190,0.15
+SO-1043,2025-02-12,North,Stationery,Pen Set Deluxe,Online,C140,5,35,14,0.15
+SO-1080,2025-02-13,East,Electronics,Smart Watch,Partner,C033,2,250,150,0.1
+SO-1060,2025-02-14,East,Electronics,Laptop Pro 14,Partner,C172,3,1200,840,0.0
+SO-1076,2025-02-14,South,Electronics,Smart Watch,Online,C108,2,250,150,0.05
+SO-1042,2025-02-15,North,Stationery,Notebook 5-pack,Online,C068,2,18,7,0.0
+SO-1069,2025-02-16,East,Furniture,Ergonomic Chair,Online,C028,1,320,190,0.05
+SO-1072,2025-02-17,South,Furniture,Ergonomic Chair,Online,C122,3,320,190,0.05
+SO-1058,2025-02-19,North,Stationery,Pen Set Deluxe,Online,C081,2,35,14,0.05
+SO-1059,2025-02-20,West,Stationery,Pen Set Deluxe,Online,C012,10,35,14,0.15
+SO-1065,2025-02-21,South,Electronics,Smart Watch,Online,C122,2,250,150,0.15
+SO-1057,2025-02-21,South,Furniture,Standing Desk,Online,C067,3,540,330,0.0
+SO-1047,2025-02-21,North,Furniture,Ergonomic Chair,Online,C034,1,320,190,0.15
+SO-1079,2025-02-24,South,Stationery,Notebook 5-pack,Online,C125,4,18,7,0.0
+SO-1052,2025-02-24,West,Electronics,Wireless Earbuds,Partner,C046,1,120,60,0.05
+SO-1077,2025-02-25,West,Furniture,Bookshelf,Retail Store,C098,1,160,95,0.05
+SO-1054,2025-02-26,East,Electronics,Wireless Earbuds,Online,C010,1,120,60,0.05
+SO-1068,2025-02-28,West,Stationery,Notebook 5-pack,Retail Store,C179,10,18,7,0.05
+SO-1119,2025-03-01,East,Stationery,Pen Set Deluxe,Retail Store,C045,5,35,14,0.05
+SO-1113,2025-03-02,East,Electronics,Wireless Earbuds,Online,C176,1,120,60,0.0
+SO-1108,2025-03-02,West,Electronics,Wireless Earbuds,Online,C064,3,120,60,0.0
+SO-1111,2025-03-04,North,Stationery,Pen Set Deluxe,Online,C062,4,35,14,0.0
+SO-1102,2025-03-04,North,Stationery,Notebook 5-pack,Retail Store,C071,4,18,7,0.15
+SO-1093,2025-03-05,West,Furniture,Ergonomic Chair,Online,C138,3,320,190,0.05
+SO-1127,2025-03-06,East,Electronics,Smart Watch,Online,C030,1,250,150,0.05
+SO-1115,2025-03-09,North,Stationery,Notebook 5-pack,Online,C146,2,18,7,0.0
+SO-1114,2025-03-09,South,Stationery,Notebook 5-pack,Retail Store,C166,4,18,7,0.0
+SO-1118,2025-03-09,West,Electronics,Laptop Pro 14,Partner,C148,1,1200,840,0.1
+SO-1088,2025-03-10,West,Electronics,Wireless Earbuds,Retail Store,C097,1,120,60,0.05
+SO-1123,2025-03-11,West,Electronics,Wireless Earbuds,Online,C132,1,120,60,0.0
+SO-1104,2025-03-12,East,Electronics,Wireless Earbuds,Online,C012,1,120,60,0.0
+SO-1101,2025-03-12,North,Stationery,Notebook 5-pack,Online,C050,5,18,7,0.0
+SO-1091,2025-03-12,North,Furniture,Bookshelf,Retail Store,C004,1,160,95,0.05
+SO-1098,2025-03-14,East,Furniture,Standing Desk,Retail Store,C126,1,540,330,0.05
+SO-1082,2025-03-14,North,Electronics,Wireless Earbuds,Online,C084,2,120,60,0.0
+SO-1122,2025-03-14,West,Stationery,Notebook 5-pack,Retail Store,C117,10,18,7,0.0
+SO-1083,2025-03-15,North,Electronics,Smart Watch,Partner,C108,2,250,150,0.0
+SO-1095,2025-03-15,East,Electronics,Wireless Earbuds,Retail Store,C087,2,120,60,0.0
+SO-1094,2025-03-15,North,Furniture,Ergonomic Chair,Partner,C023,3,320,190,0.0
+SO-1116,2025-03-15,East,Electronics,Wireless Earbuds,Partner,C129,1,120,60,0.1
+SO-1117,2025-03-16,North,Furniture,Ergonomic Chair,Online,C083,3,320,190,0.1
+SO-1096,2025-03-16,North,Stationery,Pen Set Deluxe,Retail Store,C088,10,35,14,0.0
+SO-1121,2025-03-16,South,Electronics,Smart Watch,Online,C042,1,250,150,0.0
+SO-1120,2025-03-17,West,Stationery,Notebook 5-pack,Online,C126,4,18,7,0.0
+SO-1081,2025-03-18,East,Electronics,Laptop Pro 14,Retail Store,C022,2,1200,840,0.15
+SO-1112,2025-03-18,South,Electronics,Laptop Pro 14,Retail Store,C121,1,1200,840,0.0
+SO-1105,2025-03-18,East,Electronics,Smart Watch,Retail Store,C027,1,250,150,0.0
+SO-1100,2025-03-19,East,Electronics,Smart Watch,Online,C141,3,250,150,0.0
+SO-1106,2025-03-19,South,Electronics,Smart Watch,Online,C014,2,250,150,0.0
+SO-1103,2025-03-19,West,Stationery,Pen Set Deluxe,Partner,C076,5,35,14,0.0
+SO-1086,2025-03-20,South,Electronics,Wireless Earbuds,Online,C056,1,120,60,0.05
+SO-1097,2025-03-20,East,Stationery,Notebook 5-pack,Online,C062,2,18,7,0.15
+SO-1125,2025-03-21,North,Furniture,Ergonomic Chair,Retail Store,C074,1,320,190,0.05
+SO-1085,2025-03-21,East,Electronics,Laptop Pro 14,Partner,C052,1,1200,840,0.0
+SO-1124,2025-03-22,North,Stationery,Pen Set Deluxe,Retail Store,C160,10,35,14,0.05
+SO-1126,2025-03-23,West,Furniture,Standing Desk,Retail Store,C062,1,540,330,0.15
+SO-1087,2025-03-23,North,Electronics,Wireless Earbuds,Retail Store,C030,1,120,60,0.0
+SO-1089,2025-03-23,East,Electronics,Wireless Earbuds,Retail Store,C027,3,120,60,0.15
+SO-1090,2025-03-25,West,Electronics,Smart Watch,Retail Store,C145,3,250,150,0.0
+SO-1099,2025-03-26,North,Electronics,Laptop Pro 14,Retail Store,C079,1,1200,840,0.15
+SO-1092,2025-03-27,West,Furniture,Standing Desk,Retail Store,C118,2,540,330,0.15
+SO-1084,2025-03-27,East,Electronics,Wireless Earbuds,Online,C090,1,120,60,0.0
+SO-1107,2025-03-28,South,Furniture,Standing Desk,Online,C162,1,540,330,0.15
+SO-1110,2025-03-28,South,Furniture,Bookshelf,Retail Store,C157,2,160,95,0.15
+SO-1149,2025-04-01,West,Furniture,Bookshelf,Retail Store,C074,1,160,95,0.0
+SO-1152,2025-04-02,North,Furniture,Bookshelf,Online,C107,1,160,95,0.0
+SO-1175,2025-04-03,East,Electronics,Wireless Earbuds,Retail Store,C084,3,120,60,0.05
+SO-1128,2025-04-04,West,Stationery,Notebook 5-pack,Online,C070,10,18,7,0.05
+SO-1172,2025-04-04,West,Furniture,Ergonomic Chair,Online,C169,1,320,190,0.1
+SO-1137,2025-04-05,North,Furniture,Ergonomic Chair,Retail Store,C068,1,320,190,0.0
+SO-1160,2025-04-05,South,Electronics,Laptop Pro 14,Online,C025,1,1200,840,0.0
+SO-1167,2025-04-07,North,Electronics,Laptop Pro 14,Online,C060,3,1200,840,0.0
+SO-1153,2025-04-07,West,Electronics,Wireless Earbuds,Online,C129,3,120,60,0.0
+SO-1166,2025-04-07,North,Stationery,Notebook 5-pack,Online,C033,2,18,7,0.1
+SO-1158,2025-04-08,West,Furniture,Standing Desk,Retail Store,C157,3,540,330,0.0
+SO-1145,2025-04-09,West,Stationery,Notebook 5-pack,Retail Store,C041,10,18,7,0.0
+SO-1173,2025-04-10,North,Furniture,Ergonomic Chair,Online,C103,1,320,190,0.05
+SO-1136,2025-04-11,North,Stationery,Pen Set Deluxe,Partner,C004,10,35,14,0.15
+SO-1139,2025-04-11,West,Stationery,Notebook 5-pack,Online,C018,10,18,7,0.0
+SO-1156,2025-04-12,North,Electronics,Wireless Earbuds,Retail Store,C117,2,120,60,0.0
+SO-1170,2025-04-12,North,Stationery,Notebook 5-pack,Online,C033,5,18,7,0.15
+SO-1148,2025-04-12,North,Furniture,Bookshelf,Partner,C102,1,160,95,0.0
+SO-1165,2025-04-13,West,Electronics,Wireless Earbuds,Partner,C024,1,120,60,0.15
+SO-1162,2025-04-14,West,Furniture,Bookshelf,Retail Store,C126,1,160,95,0.1
+SO-1163,2025-04-14,East,Stationery,Pen Set Deluxe,Online,C114,2,35,14,0.0
+SO-1171,2025-04-14,South,Furniture,Bookshelf,Retail Store,C132,1,160,95,0.1
+SO-1146,2025-04-15,East,Stationery,Pen Set Deluxe,Online,C065,5,35,14,0.05
+SO-1155,2025-04-15,West,Stationery,Pen Set Deluxe,Retail Store,C102,4,35,14,0.1
+SO-1169,2025-04-18,North,Electronics,Wireless Earbuds,Partner,C034,1,120,60,0.0
+SO-1161,2025-04-18,South,Electronics,Wireless Earbuds,Partner,C179,2,120,60,0.1
+SO-1134,2025-04-19,North,Electronics,Smart Watch,Retail Store,C098,2,250,150,0.05
+SO-1143,2025-04-19,North,Stationery,Notebook 5-pack,Retail Store,C098,4,18,7,0.1
+SO-1150,2025-04-20,East,Stationery,Notebook 5-pack,Retail Store,C169,4,18,7,0.15
+SO-1130,2025-04-20,West,Furniture,Standing Desk,Online,C107,1,540,330,0.0
+SO-1176,2025-04-20,East,Furniture,Bookshelf,Online,C180,2,160,95,0.0
+SO-1138,2025-04-20,West,Stationery,Notebook 5-pack,Partner,C137,2,18,7,0.05
+SO-1140,2025-04-21,East,Stationery,Notebook 5-pack,Online,C026,4,18,7,0.15
+SO-1159,2025-04-21,West,Electronics,Laptop Pro 14,Online,C105,2,1200,840,0.0
+SO-1157,2025-04-22,West,Stationery,Notebook 5-pack,Partner,C028,10,18,7,0.15
+SO-1174,2025-04-22,North,Electronics,Wireless Earbuds,Online,C156,2,120,60,0.0
+SO-1132,2025-04-22,South,Furniture,Standing Desk,Online,C086,1,540,330,0.1
+SO-1144,2025-04-22,North,Electronics,Wireless Earbuds,Online,C066,3,120,60,0.05
+SO-1135,2025-04-22,South,Stationery,Notebook 5-pack,Online,C129,4,18,7,0.1
+SO-1141,2025-04-23,East,Stationery,Pen Set Deluxe,Partner,C012,4,35,14,0.0
+SO-1133,2025-04-25,West,Furniture,Bookshelf,Partner,C179,2,160,95,0.0
+SO-1168,2025-04-25,North,Electronics,Wireless Earbuds,Partner,C038,3,120,60,0.0
+SO-1131,2025-04-26,North,Furniture,Standing Desk,Online,C151,1,540,330,0.1
+SO-1142,2025-04-26,South,Electronics,Laptop Pro 14,Online,C136,1,1200,840,0.05
+SO-1151,2025-04-27,West,Electronics,Wireless Earbuds,Retail Store,C080,1,120,60,0.05
+SO-1154,2025-04-27,West,Electronics,Wireless Earbuds,Online,C087,2,120,60,0.0
+SO-1129,2025-04-27,North,Furniture,Standing Desk,Retail Store,C099,2,540,330,0.0
+SO-1147,2025-04-28,West,Electronics,Smart Watch,Online,C098,2,250,150,0.1
+SO-1164,2025-04-28,East,Electronics,Smart Watch,Partner,C092,1,250,150,0.0
+SO-1177,2025-04-28,South,Stationery,Notebook 5-pack,Partner,C106,4,18,7,0.0
+SO-1195,2025-05-01,West,Furniture,Ergonomic Chair,Retail Store,C147,1,320,190,0.05
+SO-1192,2025-05-01,East,Electronics,Wireless Earbuds,Retail Store,C075,1,120,60,0.0
+SO-1209,2025-05-02,West,Electronics,Wireless Earbuds,Retail Store,C157,2,120,60,0.0
+SO-1182,2025-05-02,South,Stationery,Pen Set Deluxe,Retail Store,C055,5,35,14,0.0
+SO-1223,2025-05-02,East,Stationery,Notebook 5-pack,Online,C133,5,18,7,0.0
+SO-1211,2025-05-02,North,Stationery,Notebook 5-pack,Online,C174,5,18,7,0.05
+SO-1205,2025-05-02,North,Electronics,Laptop Pro 14,Partner,C024,1,1200,840,0.1
+SO-1225,2025-05-03,West,Stationery,Pen Set Deluxe,Partner,C107,10,35,14,0.0
+SO-1215,2025-05-03,North,Stationery,Notebook 5-pack,Online,C055,5,18,7,0.0
+SO-1180,2025-05-03,West,Furniture,Ergonomic Chair,Retail Store,C151,1,320,190,0.1
+SO-1193,2025-05-04,North,Electronics,Laptop Pro 14,Online,C059,2,1200,840,0.1
+SO-1213,2025-05-05,North,Stationery,Pen Set Deluxe,Retail Store,C022,10,35,14,0.0
+SO-1179,2025-05-09,East,Electronics,Smart Watch,Online,C024,1,250,150,0.0
+SO-1190,2025-05-09,North,Electronics,Wireless Earbuds,Online,C073,3,120,60,0.15
+SO-1188,2025-05-10,West,Stationery,Notebook 5-pack,Online,C159,2,18,7,0.0
+SO-1220,2025-05-10,North,Stationery,Notebook 5-pack,Online,C121,10,18,7,0.0
+SO-1224,2025-05-10,North,Electronics,Wireless Earbuds,Partner,C038,1,120,60,0.05
+SO-1212,2025-05-10,West,Electronics,Wireless Earbuds,Online,C150,3,120,60,0.15
+SO-1204,2025-05-10,South,Stationery,Notebook 5-pack,Online,C119,2,18,7,0.05
+SO-1227,2025-05-11,East,Stationery,Pen Set Deluxe,Online,C074,5,35,14,0.05
+SO-1210,2025-05-12,South,Electronics,Smart Watch,Retail Store,C174,1,250,150,0.1
+SO-1221,2025-05-12,South,Stationery,Notebook 5-pack,Online,C098,10,18,7,0.1
+SO-1200,2025-05-12,North,Stationery,Notebook 5-pack,Online,C051,4,18,7,0.0
+SO-1186,2025-05-12,East,Electronics,Laptop Pro 14,Online,C037,1,1200,840,0.15
+SO-1226,2025-05-13,South,Furniture,Standing Desk,Online,C058,1,540,330,0.0
+SO-1198,2025-05-13,West,Furniture,Bookshelf,Retail Store,C057,2,160,95,0.0
+SO-1208,2025-05-15,West,Electronics,Wireless Earbuds,Online,C166,1,120,60,0.0
+SO-1197,2025-05-15,South,Stationery,Notebook 5-pack,Online,C112,2,18,7,0.1
+SO-1222,2025-05-17,West,Furniture,Ergonomic Chair,Partner,C036,1,320,190,0.0
+SO-1217,2025-05-17,East,Stationery,Notebook 5-pack,Partner,C159,2,18,7,0.0
+SO-1214,2025-05-18,West,Electronics,Smart Watch,Retail Store,C176,1,250,150,0.1
+SO-1194,2025-05-18,North,Stationery,Notebook 5-pack,Partner,C011,5,18,7,0.05
+SO-1184,2025-05-19,West,Electronics,Wireless Earbuds,Partner,C160,2,120,60,0.1
+SO-1201,2025-05-20,North,Electronics,Wireless Earbuds,Retail Store,C127,1,120,60,0.05
+SO-1218,2025-05-20,North,Electronics,Smart Watch,Retail Store,C160,1,250,150,0.0
+SO-1206,2025-05-20,East,Furniture,Standing Desk,Partner,C011,2,540,330,0.05
+SO-1187,2025-05-21,South,Stationery,Pen Set Deluxe,Online,C041,4,35,14,0.0
+SO-1203,2025-05-21,North,Stationery,Pen Set Deluxe,Online,C114,5,35,14,0.15
+SO-1191,2025-05-22,North,Stationery,Notebook 5-pack,Online,C154,5,18,7,0.0
+SO-1185,2025-05-22,North,Stationery,Notebook 5-pack,Online,C080,5,18,7,0.0
+SO-1189,2025-05-22,East,Electronics,Wireless Earbuds,Online,C114,2,120,60,0.05
+SO-1183,2025-05-22,South,Furniture,Standing Desk,Retail Store,C030,1,540,330,0.0
+SO-1196,2025-05-23,South,Stationery,Notebook 5-pack,Partner,C044,2,18,7,0.1
+SO-1219,2025-05-24,South,Furniture,Ergonomic Chair,Retail Store,C114,2,320,190,0.1
+SO-1199,2025-05-25,East,Electronics,Wireless Earbuds,Retail Store,C050,3,120,60,0.0
+SO-1216,2025-05-25,West,Furniture,Standing Desk,Online,C076,1,540,330,0.0
+SO-1202,2025-05-25,South,Furniture,Bookshelf,Partner,C145,3,160,95,0.15
+SO-1207,2025-05-26,South,Furniture,Bookshelf,Online,C039,1,160,95,0.0
+SO-1178,2025-05-27,East,Furniture,Ergonomic Chair,Online,C081,2,320,190,0.15
+SO-1265,2025-06-02,East,Stationery,Pen Set Deluxe,Retail Store,C107,5,35,14,0.1
+SO-1230,2025-06-04,North,Stationery,Notebook 5-pack,Online,C164,5,18,7,0.1
+SO-1248,2025-06-05,South,Electronics,Laptop Pro 14,Partner,C009,1,1200,840,0.1
+SO-1261,2025-06-05,South,Electronics,Smart Watch,Retail Store,C089,1,250,150,0.1
+SO-1249,2025-06-05,South,Stationery,Notebook 5-pack,Online,C036,5,18,7,0.1
+SO-1260,2025-06-06,East,Stationery,Notebook 5-pack,Partner,C032,10,18,7,0.1
+SO-1255,2025-06-06,North,Stationery,Notebook 5-pack,Online,C036,4,18,7,0.0
+SO-1253,2025-06-06,West,Stationery,Pen Set Deluxe,Partner,C082,2,35,14,0.15
+SO-1233,2025-06-06,North,Stationery,Notebook 5-pack,Retail Store,C130,5,18,7,0.1
+SO-1237,2025-06-06,West,Stationery,Notebook 5-pack,Online,C047,10,18,7,0.0
+SO-1232,2025-06-08,North,Stationery,Notebook 5-pack,Online,C147,10,18,7,0.05
+SO-1241,2025-06-09,South,Electronics,Wireless Earbuds,Online,C113,1,120,60,0.05
+SO-1229,2025-06-09,East,Electronics,Wireless Earbuds,Retail Store,C136,1,120,60,0.05
+SO-1263,2025-06-10,East,Stationery,Notebook 5-pack,Retail Store,C044,4,18,7,0.15
+SO-1262,2025-06-10,East,Stationery,Notebook 5-pack,Retail Store,C033,4,18,7,0.15
+SO-1271,2025-06-10,North,Stationery,Pen Set Deluxe,Partner,C041,10,35,14,0.0
+SO-1239,2025-06-11,West,Stationery,Pen Set Deluxe,Retail Store,C065,10,35,14,0.0
+SO-1242,2025-06-11,South,Stationery,Pen Set Deluxe,Retail Store,C069,10,35,14,0.0
+SO-1244,2025-06-11,East,Electronics,Wireless Earbuds,Online,C155,1,120,60,0.15
+SO-1270,2025-06-11,North,Electronics,Wireless Earbuds,Online,C025,1,120,60,0.0
+SO-1274,2025-06-12,South,Electronics,Laptop Pro 14,Partner,C168,1,1200,840,0.15
+SO-1250,2025-06-12,North,Furniture,Ergonomic Chair,Online,C048,1,320,190,0.05
+SO-1254,2025-06-12,West,Stationery,Notebook 5-pack,Partner,C180,5,18,7,0.15
+SO-1258,2025-06-14,North,Stationery,Notebook 5-pack,Online,C019,2,18,7,0.05
+SO-1268,2025-06-14,South,Furniture,Standing Desk,Online,C082,1,540,330,0.15
+SO-1246,2025-06-14,North,Electronics,Wireless Earbuds,Retail Store,C094,1,120,60,0.1
+SO-1245,2025-06-14,South,Electronics,Wireless Earbuds,Online,C091,2,120,60,0.1
+SO-1259,2025-06-15,West,Stationery,Notebook 5-pack,Retail Store,C164,4,18,7,0.1
+SO-1273,2025-06-16,East,Electronics,Laptop Pro 14,Partner,C056,2,1200,840,0.1
+SO-1251,2025-06-17,North,Furniture,Ergonomic Chair,Retail Store,C115,3,320,190,0.0
+SO-1234,2025-06-18,North,Electronics,Laptop Pro 14,Online,C096,2,1200,840,0.0
+SO-1272,2025-06-19,South,Stationery,Notebook 5-pack,Retail Store,C128,4,18,7,0.0
+SO-1257,2025-06-20,South,Stationery,Pen Set Deluxe,Retail Store,C123,5,35,14,0.1
+SO-1264,2025-06-20,West,Stationery,Notebook 5-pack,Retail Store,C008,5,18,7,0.0
+SO-1252,2025-06-20,North,Electronics,Smart Watch,Online,C019,2,250,150,0.05
+SO-1266,2025-06-21,North,Electronics,Laptop Pro 14,Partner,C124,3,1200,840,0.0
+SO-1228,2025-06-23,South,Stationery,Notebook 5-pack,Online,C021,10,18,7,0.0
+SO-1243,2025-06-24,East,Furniture,Ergonomic Chair,Partner,C140,2,320,190,0.0
+SO-1235,2025-06-24,South,Electronics,Laptop Pro 14,Retail Store,C161,1,1200,840,0.0
+SO-1236,2025-06-25,North,Furniture,Bookshelf,Online,C087,1,160,95,0.15
+SO-1256,2025-06-26,East,Furniture,Standing Desk,Online,C142,1,540,330,0.0
+SO-1247,2025-06-26,North,Stationery,Notebook 5-pack,Retail Store,C113,2,18,7,0.0
+SO-1267,2025-06-26,South,Stationery,Notebook 5-pack,Retail Store,C041,5,18,7,0.05
+SO-1269,2025-06-28,North,Electronics,Smart Watch,Online,C144,2,250,150,0.0
+SO-1302,2025-07-01,North,Electronics,Smart Watch,Partner,C073,3,250,150,0.05
+SO-1319,2025-07-02,East,Electronics,Smart Watch,Retail Store,C166,1,250,150,0.05
+SO-1318,2025-07-02,East,Furniture,Ergonomic Chair,Online,C018,1,320,190,0.05
+SO-1315,2025-07-04,North,Stationery,Notebook 5-pack,Retail Store,C015,10,18,7,0.05
+SO-1287,2025-07-04,South,Electronics,Wireless Earbuds,Online,C177,2,120,60,0.0
+SO-1289,2025-07-05,South,Furniture,Bookshelf,Retail Store,C135,3,160,95,0.05
+SO-1316,2025-07-05,East,Furniture,Bookshelf,Retail Store,C173,2,160,95,0.0
+SO-1307,2025-07-06,West,Stationery,Pen Set Deluxe,Online,C099,5,35,14,0.0
+SO-1292,2025-07-08,East,Stationery,Pen Set Deluxe,Retail Store,C126,5,35,14,0.0
+SO-1311,2025-07-08,South,Electronics,Wireless Earbuds,Online,C156,1,120,60,0.0
+SO-1304,2025-07-09,South,Electronics,Wireless Earbuds,Retail Store,C166,1,120,60,0.0
+SO-1282,2025-07-11,East,Furniture,Standing Desk,Retail Store,C077,3,540,330,0.05
+SO-1280,2025-07-11,North,Stationery,Notebook 5-pack,Partner,C036,10,18,7,0.0
+SO-1309,2025-07-12,South,Stationery,Notebook 5-pack,Online,C176,2,18,7,0.1
+SO-1276,2025-07-12,South,Stationery,Notebook 5-pack,Retail Store,C050,2,18,7,0.0
+SO-1279,2025-07-12,East,Stationery,Notebook 5-pack,Online,C036,10,18,7,0.15
+SO-1294,2025-07-13,North,Stationery,Notebook 5-pack,Online,C021,4,18,7,0.0
+SO-1288,2025-07-14,West,Furniture,Standing Desk,Partner,C016,3,540,330,0.15
+SO-1312,2025-07-14,East,Stationery,Notebook 5-pack,Retail Store,C153,4,18,7,0.0
+SO-1295,2025-07-15,North,Stationery,Notebook 5-pack,Partner,C070,10,18,7,0.1
+SO-1308,2025-07-15,East,Stationery,Notebook 5-pack,Retail Store,C067,5,18,7,0.15
+SO-1275,2025-07-16,West,Electronics,Smart Watch,Online,C068,1,250,150,0.15
+SO-1293,2025-07-16,North,Electronics,Smart Watch,Retail Store,C140,1,250,150,0.05
+SO-1314,2025-07-17,North,Electronics,Wireless Earbuds,Online,C134,3,120,60,0.05
+SO-1313,2025-07-17,North,Furniture,Ergonomic Chair,Retail Store,C016,1,320,190,0.1
+SO-1277,2025-07-18,East,Electronics,Smart Watch,Retail Store,C072,2,250,150,0.1
+SO-1285,2025-07-19,East,Electronics,Wireless Earbuds,Online,C162,1,120,60,0.15
+SO-1300,2025-07-19,West,Electronics,Wireless Earbuds,Online,C046,1,120,60,0.0
+SO-1306,2025-07-20,East,Stationery,Pen Set Deluxe,Online,C172,10,35,14,0.0
+SO-1286,2025-07-20,West,Stationery,Notebook 5-pack,Online,C147,4,18,7,0.15
+SO-1281,2025-07-20,West,Electronics,Smart Watch,Retail Store,C077,2,250,150,0.1
+SO-1303,2025-07-21,West,Furniture,Bookshelf,Online,C130,2,160,95,0.05
+SO-1299,2025-07-21,South,Electronics,Wireless Earbuds,Retail Store,C023,1,120,60,0.15
+SO-1298,2025-07-22,South,Stationery,Notebook 5-pack,Partner,C122,4,18,7,0.05
+SO-1278,2025-07-22,South,Stationery,Notebook 5-pack,Retail Store,C087,2,18,7,0.1
+SO-1297,2025-07-22,North,Stationery,Pen Set Deluxe,Online,C121,4,35,14,0.0
+SO-1305,2025-07-23,East,Electronics,Wireless Earbuds,Retail Store,C050,1,120,60,0.0
+SO-1310,2025-07-23,East,Stationery,Notebook 5-pack,Partner,C095,2,18,7,0.1
+SO-1296,2025-07-23,East,Electronics,Wireless Earbuds,Retail Store,C063,1,120,60,0.0
+SO-1317,2025-07-24,West,Electronics,Laptop Pro 14,Retail Store,C149,1,1200,840,0.0
+SO-1291,2025-07-26,North,Stationery,Notebook 5-pack,Online,C143,10,18,7,0.0
+SO-1284,2025-07-26,East,Stationery,Pen Set Deluxe,Online,C168,2,35,14,0.1
+SO-1301,2025-07-27,North,Furniture,Ergonomic Chair,Retail Store,C075,2,320,190,0.0
+SO-1283,2025-07-27,East,Electronics,Laptop Pro 14,Partner,C150,1,1200,840,0.0
+SO-1337,2025-08-01,West,Electronics,Wireless Earbuds,Online,C123,1,120,60,0.0
+SO-1364,2025-08-03,South,Electronics,Wireless Earbuds,Retail Store,C040,1,120,60,0.15
+SO-1360,2025-08-03,North,Furniture,Standing Desk,Online,C020,1,540,330,0.0
+SO-1340,2025-08-04,East,Stationery,Notebook 5-pack,Online,C053,10,18,7,0.0
+SO-1327,2025-08-05,North,Furniture,Standing Desk,Partner,C148,1,540,330,0.0
+SO-1334,2025-08-07,West,Electronics,Smart Watch,Partner,C024,1,250,150,0.1
+SO-1347,2025-08-07,North,Furniture,Standing Desk,Retail Store,C158,1,540,330,0.05
+SO-1336,2025-08-07,South,Stationery,Notebook 5-pack,Partner,C086,4,18,7,0.0
+SO-1329,2025-08-08,North,Furniture,Ergonomic Chair,Partner,C045,1,320,190,0.15
+SO-1325,2025-08-08,East,Electronics,Wireless Earbuds,Online,C173,1,120,60,0.15
+SO-1324,2025-08-09,North,Electronics,Wireless Earbuds,Retail Store,C158,1,120,60,0.0
+SO-1341,2025-08-11,West,Furniture,Ergonomic Chair,Retail Store,C005,3,320,190,0.0
+SO-1320,2025-08-12,West,Stationery,Pen Set Deluxe,Partner,C097,10,35,14,0.0
+SO-1365,2025-08-13,North,Electronics,Smart Watch,Partner,C114,1,250,150,0.0
+SO-1331,2025-08-13,South,Stationery,Notebook 5-pack,Online,C048,10,18,7,0.1
+SO-1322,2025-08-13,West,Furniture,Bookshelf,Retail Store,C077,1,160,95,0.05
+SO-1339,2025-08-15,South,Furniture,Bookshelf,Online,C128,1,160,95,0.05
+SO-1352,2025-08-15,North,Furniture,Bookshelf,Partner,C021,1,160,95,0.15
+SO-1332,2025-08-16,South,Electronics,Wireless Earbuds,Retail Store,C119,1,120,60,0.0
+SO-1356,2025-08-16,East,Electronics,Wireless Earbuds,Online,C140,1,120,60,0.1
+SO-1344,2025-08-16,North,Furniture,Ergonomic Chair,Retail Store,C126,1,320,190,0.0
+SO-1333,2025-08-18,East,Furniture,Ergonomic Chair,Online,C063,2,320,190,0.0
+SO-1345,2025-08-18,West,Stationery,Pen Set Deluxe,Online,C172,2,35,14,0.0
+SO-1342,2025-08-18,North,Stationery,Pen Set Deluxe,Online,C059,10,35,14,0.05
+SO-1355,2025-08-19,North,Stationery,Pen Set Deluxe,Partner,C178,2,35,14,0.1
+SO-1343,2025-08-19,North,Stationery,Notebook 5-pack,Partner,C165,5,18,7,0.15
+SO-1328,2025-08-19,North,Stationery,Notebook 5-pack,Partner,C170,5,18,7,0.1
+SO-1351,2025-08-20,North,Furniture,Bookshelf,Online,C096,1,160,95,0.05
+SO-1361,2025-08-20,West,Stationery,Notebook 5-pack,Online,C163,10,18,7,0.0
+SO-1354,2025-08-21,North,Electronics,Laptop Pro 14,Partner,C166,1,1200,840,0.0
+SO-1357,2025-08-22,North,Electronics,Laptop Pro 14,Online,C037,1,1200,840,0.15
+SO-1363,2025-08-22,North,Furniture,Bookshelf,Retail Store,C064,2,160,95,0.15
+SO-1321,2025-08-22,East,Stationery,Pen Set Deluxe,Online,C046,4,35,14,0.1
+SO-1359,2025-08-22,East,Stationery,Pen Set Deluxe,Online,C177,10,35,14,0.15
+SO-1348,2025-08-22,East,Furniture,Standing Desk,Online,C005,1,540,330,0.1
+SO-1323,2025-08-22,West,Stationery,Notebook 5-pack,Online,C089,10,18,7,0.0
+SO-1330,2025-08-22,North,Furniture,Ergonomic Chair,Online,C165,2,320,190,0.15
+SO-1338,2025-08-23,West,Stationery,Notebook 5-pack,Retail Store,C073,10,18,7,0.05
+SO-1335,2025-08-24,South,Stationery,Notebook 5-pack,Retail Store,C011,5,18,7,0.0
+SO-1346,2025-08-25,West,Electronics,Laptop Pro 14,Online,C039,1,1200,840,0.0
+SO-1366,2025-08-25,North,Electronics,Wireless Earbuds,Online,C143,1,120,60,0.1
+SO-1350,2025-08-26,West,Stationery,Pen Set Deluxe,Retail Store,C062,2,35,14,0.0
+SO-1362,2025-08-26,South,Stationery,Pen Set Deluxe,Partner,C111,4,35,14,0.0
+SO-1358,2025-08-27,North,Furniture,Ergonomic Chair,Retail Store,C146,1,320,190,0.05
+SO-1326,2025-08-28,South,Electronics,Laptop Pro 14,Online,C056,1,1200,840,0.0
+SO-1353,2025-08-28,South,Stationery,Notebook 5-pack,Online,C122,2,18,7,0.0
+SO-1384,2025-09-01,East,Electronics,Wireless Earbuds,Retail Store,C149,1,120,60,0.15
+SO-1393,2025-09-01,East,Stationery,Notebook 5-pack,Partner,C017,5,18,7,0.1
+SO-1383,2025-09-02,West,Furniture,Bookshelf,Online,C111,2,160,95,0.0
+SO-1403,2025-09-03,North,Furniture,Bookshelf,Online,C138,1,160,95,0.0
+SO-1380,2025-09-03,South,Furniture,Ergonomic Chair,Online,C130,3,320,190,0.15
+SO-1382,2025-09-03,East,Electronics,Wireless Earbuds,Online,C166,1,120,60,0.1
+SO-1394,2025-09-04,South,Stationery,Notebook 5-pack,Online,C030,4,18,7,0.0
+SO-1374,2025-09-05,West,Electronics,Smart Watch,Online,C081,3,250,150,0.0
+SO-1413,2025-09-05,East,Stationery,Notebook 5-pack,Retail Store,C126,4,18,7,0.0
+SO-1400,2025-09-06,North,Furniture,Standing Desk,Partner,C159,1,540,330,0.0
+SO-1399,2025-09-06,East,Furniture,Standing Desk,Retail Store,C045,3,540,330,0.1
+SO-1377,2025-09-06,West,Stationery,Notebook 5-pack,Online,C054,2,18,7,0.05
+SO-1404,2025-09-06,East,Stationery,Notebook 5-pack,Online,C030,10,18,7,0.0
+SO-1406,2025-09-07,North,Stationery,Pen Set Deluxe,Partner,C116,4,35,14,0.0
+SO-1370,2025-09-09,North,Furniture,Standing Desk,Online,C077,1,540,330,0.05
+SO-1376,2025-09-09,North,Stationery,Notebook 5-pack,Retail Store,C152,5,18,7,0.1
+SO-1418,2025-09-09,South,Electronics,Smart Watch,Retail Store,C145,1,250,150,0.05
+SO-1389,2025-09-10,North,Electronics,Laptop Pro 14,Online,C028,1,1200,840,0.15
+SO-1407,2025-09-12,West,Stationery,Pen Set Deluxe,Online,C061,10,35,14,0.0
+SO-1417,2025-09-12,North,Stationery,Pen Set Deluxe,Online,C055,10,35,14,0.05
+SO-1398,2025-09-12,South,Stationery,Notebook 5-pack,Online,C099,10,18,7,0.05
+SO-1396,2025-09-12,East,Electronics,Smart Watch,Partner,C077,2,250,150,0.1
+SO-1392,2025-09-13,West,Electronics,Laptop Pro 14,Online,C110,3,1200,840,0.05
+SO-1375,2025-09-13,West,Stationery,Pen Set Deluxe,Retail Store,C084,10,35,14,0.05
+SO-1381,2025-09-14,East,Furniture,Bookshelf,Partner,C153,1,160,95,0.15
+SO-1391,2025-09-14,East,Stationery,Pen Set Deluxe,Online,C169,10,35,14,0.05
+SO-1388,2025-09-16,South,Electronics,Smart Watch,Retail Store,C082,1,250,150,0.0
+SO-1379,2025-09-16,North,Electronics,Wireless Earbuds,Retail Store,C109,1,120,60,0.05
+SO-1402,2025-09-17,South,Stationery,Notebook 5-pack,Partner,C126,10,18,7,0.0
+SO-1415,2025-09-17,South,Stationery,Notebook 5-pack,Online,C149,5,18,7,0.0
+SO-1386,2025-09-17,South,Electronics,Wireless Earbuds,Online,C022,1,120,60,0.0
+SO-1367,2025-09-17,North,Furniture,Ergonomic Chair,Retail Store,C153,1,320,190,0.1
+SO-1369,2025-09-18,East,Stationery,Pen Set Deluxe,Online,C069,4,35,14,0.0
+SO-1410,2025-09-18,North,Electronics,Wireless Earbuds,Partner,C075,3,120,60,0.0
+SO-1411,2025-09-19,West,Electronics,Wireless Earbuds,Retail Store,C025,3,120,60,0.0
+SO-1385,2025-09-19,South,Electronics,Wireless Earbuds,Retail Store,C151,1,120,60,0.15
+SO-1414,2025-09-19,South,Stationery,Notebook 5-pack,Online,C024,10,18,7,0.05
+SO-1397,2025-09-19,South,Electronics,Wireless Earbuds,Online,C030,1,120,60,0.0
+SO-1372,2025-09-20,North,Electronics,Wireless Earbuds,Online,C102,1,120,60,0.0
+SO-1409,2025-09-20,West,Electronics,Wireless Earbuds,Partner,C146,1,120,60,0.0
+SO-1395,2025-09-22,East,Stationery,Pen Set Deluxe,Retail Store,C151,5,35,14,0.0
+SO-1405,2025-09-25,East,Furniture,Bookshelf,Retail Store,C113,1,160,95,0.1
+SO-1412,2025-09-25,West,Stationery,Notebook 5-pack,Online,C034,5,18,7,0.0
+SO-1368,2025-09-26,North,Electronics,Smart Watch,Online,C022,2,250,150,0.15
+SO-1408,2025-09-26,West,Stationery,Notebook 5-pack,Retail Store,C110,5,18,7,0.0
+SO-1378,2025-09-26,West,Electronics,Smart Watch,Retail Store,C105,1,250,150,0.15
+SO-1390,2025-09-26,East,Electronics,Wireless Earbuds,Retail Store,C085,1,120,60,0.1
+SO-1371,2025-09-26,West,Electronics,Laptop Pro 14,Retail Store,C127,1,1200,840,0.1
+SO-1387,2025-09-27,South,Stationery,Pen Set Deluxe,Online,C053,5,35,14,0.1
+SO-1373,2025-09-27,South,Stationery,Notebook 5-pack,Online,C167,5,18,7,0.1
+SO-1401,2025-09-28,South,Electronics,Smart Watch,Online,C099,1,250,150,0.1
+SO-1416,2025-09-28,East,Stationery,Notebook 5-pack,Online,C171,2,18,7,0.15
+SO-1471,2025-10-01,North,Electronics,Smart Watch,Online,C048,2,250,150,0.0
+SO-1425,2025-10-01,West,Stationery,Notebook 5-pack,Online,C034,2,18,7,0.05
+SO-1436,2025-10-01,North,Furniture,Bookshelf,Online,C016,1,160,95,0.05
+SO-1448,2025-10-02,West,Furniture,Standing Desk,Online,C010,2,540,330,0.1
+SO-1457,2025-10-02,North,Stationery,Pen Set Deluxe,Partner,C134,5,35,14,0.05
+SO-1470,2025-10-02,West,Stationery,Pen Set Deluxe,Online,C102,4,35,14,0.05
+SO-1441,2025-10-03,East,Stationery,Pen Set Deluxe,Online,C171,10,35,14,0.15
+SO-1469,2025-10-03,West,Electronics,Wireless Earbuds,Online,C085,2,120,60,0.0
+SO-1426,2025-10-03,East,Electronics,Wireless Earbuds,Online,C081,1,120,60,0.0
+SO-1459,2025-10-03,East,Stationery,Notebook 5-pack,Online,C075,10,18,7,0.0
+SO-1434,2025-10-03,West,Furniture,Bookshelf,Partner,C034,1,160,95,0.05
+SO-1462,2025-10-04,South,Electronics,Wireless Earbuds,Online,C092,2,120,60,0.0
+SO-1444,2025-10-04,West,Stationery,Notebook 5-pack,Online,C017,5,18,7,0.0
+SO-1467,2025-10-04,North,Furniture,Standing Desk,Online,C057,1,540,330,0.0
+SO-1420,2025-10-04,South,Stationery,Pen Set Deluxe,Partner,C110,10,35,14,0.0
+SO-1429,2025-10-05,West,Stationery,Pen Set Deluxe,Online,C026,10,35,14,0.0
+SO-1432,2025-10-07,North,Furniture,Bookshelf,Online,C166,3,160,95,0.0
+SO-1468,2025-10-07,East,Stationery,Notebook 5-pack,Online,C020,2,18,7,0.0
+SO-1439,2025-10-07,South,Stationery,Pen Set Deluxe,Retail Store,C167,5,35,14,0.15
+SO-1424,2025-10-07,East,Furniture,Standing Desk,Retail Store,C114,1,540,330,0.0
+SO-1451,2025-10-08,North,Stationery,Notebook 5-pack,Online,C073,10,18,7,0.0
+SO-1461,2025-10-09,North,Electronics,Wireless Earbuds,Retail Store,C028,1,120,60,0.0
+SO-1472,2025-10-09,North,Furniture,Ergonomic Chair,Retail Store,C063,1,320,190,0.15
+SO-1431,2025-10-09,East,Stationery,Notebook 5-pack,Retail Store,C169,5,18,7,0.0
+SO-1427,2025-10-10,East,Electronics,Wireless Earbuds,Retail Store,C018,1,120,60,0.1
+SO-1473,2025-10-10,South,Furniture,Standing Desk,Online,C099,3,540,330,0.0
+SO-1452,2025-10-11,North,Electronics,Wireless Earbuds,Online,C145,2,120,60,0.0
+SO-1455,2025-10-12,West,Stationery,Notebook 5-pack,Online,C169,2,18,7,0.05
+SO-1443,2025-10-12,North,Furniture,Bookshelf,Online,C069,1,160,95,0.15
+SO-1423,2025-10-13,South,Stationery,Notebook 5-pack,Online,C025,4,18,7,0.0
+SO-1463,2025-10-15,West,Electronics,Smart Watch,Online,C176,1,250,150,0.0
+SO-1437,2025-10-17,East,Electronics,Smart Watch,Online,C103,3,250,150,0.0
+SO-1454,2025-10-18,North,Stationery,Notebook 5-pack,Online,C060,4,18,7,0.1
+SO-1428,2025-10-19,South,Electronics,Laptop Pro 14,Retail Store,C161,1,1200,840,0.15
+SO-1440,2025-10-21,East,Electronics,Laptop Pro 14,Partner,C015,2,1200,840,0.0
+SO-1422,2025-10-21,South,Electronics,Smart Watch,Partner,C043,1,250,150,0.0
+SO-1438,2025-10-21,North,Furniture,Bookshelf,Online,C021,3,160,95,0.1
+SO-1442,2025-10-22,East,Stationery,Notebook 5-pack,Retail Store,C042,2,18,7,0.05
+SO-1465,2025-10-23,South,Electronics,Wireless Earbuds,Online,C077,1,120,60,0.0
+SO-1458,2025-10-23,East,Stationery,Pen Set Deluxe,Retail Store,C164,2,35,14,0.05
+SO-1445,2025-10-23,South,Stationery,Pen Set Deluxe,Retail Store,C015,2,35,14,0.05
+SO-1421,2025-10-23,North,Stationery,Pen Set Deluxe,Partner,C071,5,35,14,0.0
+SO-1453,2025-10-24,East,Stationery,Notebook 5-pack,Online,C051,5,18,7,0.15
+SO-1447,2025-10-24,North,Electronics,Wireless Earbuds,Partner,C004,3,120,60,0.0
+SO-1430,2025-10-25,South,Electronics,Wireless Earbuds,Online,C036,2,120,60,0.0
+SO-1433,2025-10-26,South,Stationery,Pen Set Deluxe,Online,C164,10,35,14,0.1
+SO-1419,2025-10-26,North,Electronics,Smart Watch,Retail Store,C118,1,250,150,0.0
+SO-1449,2025-10-26,North,Stationery,Pen Set Deluxe,Online,C082,10,35,14,0.0
+SO-1450,2025-10-27,North,Electronics,Wireless Earbuds,Retail Store,C014,1,120,60,0.0
+SO-1466,2025-10-27,West,Stationery,Pen Set Deluxe,Retail Store,C141,10,35,14,0.0
+SO-1464,2025-10-27,North,Stationery,Notebook 5-pack,Partner,C038,2,18,7,0.0
+SO-1435,2025-10-28,East,Stationery,Notebook 5-pack,Online,C121,5,18,7,0.0
+SO-1460,2025-10-28,East,Electronics,Smart Watch,Retail Store,C082,2,250,150,0.05
+SO-1456,2025-10-28,North,Stationery,Notebook 5-pack,Partner,C108,2,18,7,0.05
+SO-1528,2025-11-01,East,Furniture,Standing Desk,Retail Store,C003,1,540,330,0.0
+SO-1484,2025-11-01,East,Electronics,Wireless Earbuds,Partner,C094,1,120,60,0.0
+SO-1517,2025-11-01,South,Electronics,Smart Watch,Partner,C179,1,250,150,0.15
+SO-1505,2025-11-02,North,Electronics,Wireless Earbuds,Online,C139,1,120,60,0.05
+SO-1477,2025-11-02,East,Stationery,Notebook 5-pack,Partner,C041,5,18,7,0.0
+SO-1495,2025-11-03,North,Stationery,Notebook 5-pack,Online,C027,5,18,7,0.0
+SO-1538,2025-11-04,East,Furniture,Standing Desk,Retail Store,C047,1,540,330,0.15
+SO-1531,2025-11-04,East,Electronics,Laptop Pro 14,Retail Store,C073,1,1200,840,0.0
+SO-1518,2025-11-04,South,Stationery,Pen Set Deluxe,Retail Store,C083,4,35,14,0.0
+SO-1515,2025-11-06,East,Electronics,Wireless Earbuds,Retail Store,C103,1,120,60,0.0
+SO-1522,2025-11-06,West,Electronics,Wireless Earbuds,Online,C117,1,120,60,0.0
+SO-1504,2025-11-06,South,Furniture,Ergonomic Chair,Online,C069,1,320,190,0.1
+SO-1498,2025-11-06,North,Electronics,Laptop Pro 14,Online,C179,1,1200,840,0.1
+SO-1489,2025-11-06,East,Stationery,Notebook 5-pack,Online,C128,4,18,7,0.0
+SO-1488,2025-11-06,West,Stationery,Notebook 5-pack,Retail Store,C146,10,18,7,0.0
+SO-1486,2025-11-06,East,Stationery,Notebook 5-pack,Online,C144,10,18,7,0.15
+SO-1509,2025-11-07,South,Stationery,Notebook 5-pack,Partner,C112,2,18,7,0.0
+SO-1543,2025-11-07,West,Electronics,Smart Watch,Partner,C037,3,250,150,0.0
+SO-1478,2025-11-08,East,Stationery,Notebook 5-pack,Partner,C148,2,18,7,0.05
+SO-1533,2025-11-09,North,Stationery,Notebook 5-pack,Retail Store,C062,5,18,7,0.0
+SO-1529,2025-11-09,South,Stationery,Notebook 5-pack,Online,C090,5,18,7,0.05
+SO-1503,2025-11-09,South,Electronics,Wireless Earbuds,Online,C098,3,120,60,0.0
+SO-1530,2025-11-09,East,Electronics,Wireless Earbuds,Partner,C102,1,120,60,0.1
+SO-1526,2025-11-10,North,Electronics,Laptop Pro 14,Retail Store,C055,1,1200,840,0.0
+SO-1521,2025-11-10,East,Stationery,Notebook 5-pack,Retail Store,C146,4,18,7,0.0
+SO-1501,2025-11-10,North,Stationery,Notebook 5-pack,Online,C044,10,18,7,0.15
+SO-1502,2025-11-10,South,Stationery,Pen Set Deluxe,Online,C126,2,35,14,0.15
+SO-1539,2025-11-11,North,Stationery,Notebook 5-pack,Partner,C108,5,18,7,0.0
+SO-1476,2025-11-11,North,Furniture,Ergonomic Chair,Retail Store,C008,1,320,190,0.0
+SO-1490,2025-11-11,West,Stationery,Notebook 5-pack,Online,C023,5,18,7,0.15
+SO-1496,2025-11-11,North,Electronics,Wireless Earbuds,Online,C024,2,120,60,0.0
+SO-1492,2025-11-12,East,Electronics,Wireless Earbuds,Online,C113,1,120,60,0.15
+SO-1523,2025-11-12,West,Stationery,Notebook 5-pack,Retail Store,C163,5,18,7,0.0
+SO-1537,2025-11-12,West,Furniture,Standing Desk,Partner,C047,1,540,330,0.0
+SO-1540,2025-11-12,South,Electronics,Wireless Earbuds,Online,C014,1,120,60,0.15
+SO-1479,2025-11-12,North,Stationery,Pen Set Deluxe,Retail Store,C179,4,35,14,0.0
+SO-1514,2025-11-12,East,Stationery,Pen Set Deluxe,Retail Store,C122,10,35,14,0.0
+SO-1485,2025-11-12,East,Stationery,Notebook 5-pack,Online,C083,10,18,7,0.0
+SO-1516,2025-11-13,North,Stationery,Pen Set Deluxe,Online,C069,4,35,14,0.0
+SO-1475,2025-11-13,East,Stationery,Notebook 5-pack,Online,C145,10,18,7,0.1
+SO-1511,2025-11-13,South,Furniture,Bookshelf,Online,C118,3,160,95,0.0
+SO-1500,2025-11-13,North,Furniture,Bookshelf,Online,C110,2,160,95,0.0
+SO-1493,2025-11-14,West,Stationery,Pen Set Deluxe,Online,C097,10,35,14,0.0
+SO-1474,2025-11-14,North,Electronics,Wireless Earbuds,Partner,C140,3,120,60,0.0
+SO-1535,2025-11-16,South,Stationery,Pen Set Deluxe,Retail Store,C150,10,35,14,0.15
+SO-1520,2025-11-16,West,Stationery,Notebook 5-pack,Retail Store,C041,5,18,7,0.0
+SO-1507,2025-11-18,South,Stationery,Notebook 5-pack,Online,C009,4,18,7,0.1
+SO-1525,2025-11-18,West,Electronics,Smart Watch,Online,C177,1,250,150,0.0
+SO-1480,2025-11-19,West,Electronics,Laptop Pro 14,Retail Store,C145,1,1200,840,0.0
+SO-1508,2025-11-19,North,Stationery,Pen Set Deluxe,Retail Store,C045,4,35,14,0.0
+SO-1536,2025-11-19,East,Stationery,Notebook 5-pack,Retail Store,C122,4,18,7,0.15
+SO-1541,2025-11-19,North,Furniture,Bookshelf,Partner,C129,3,160,95,0.0
+SO-1513,2025-11-19,East,Stationery,Notebook 5-pack,Online,C074,2,18,7,0.1
+SO-1497,2025-11-20,South,Stationery,Pen Set Deluxe,Retail Store,C156,2,35,14,0.05
+SO-1482,2025-11-20,South,Electronics,Wireless Earbuds,Online,C158,3,120,60,0.0
+SO-1487,2025-11-20,South,Stationery,Notebook 5-pack,Retail Store,C076,4,18,7,0.0
+SO-1527,2025-11-21,North,Electronics,Wireless Earbuds,Online,C006,1,120,60,0.15
+SO-1532,2025-11-22,South,Electronics,Wireless Earbuds,Online,C084,1,120,60,0.0
+SO-1491,2025-11-22,North,Stationery,Notebook 5-pack,Online,C178,10,18,7,0.0
+SO-1524,2025-11-22,South,Electronics,Laptop Pro 14,Online,C122,1,1200,840,0.1
+SO-1519,2025-11-24,North,Furniture,Ergonomic Chair,Online,C105,1,320,190,0.15
+SO-1499,2025-11-24,East,Stationery,Pen Set Deluxe,Online,C025,5,35,14,0.0
+SO-1506,2025-11-25,North,Furniture,Bookshelf,Online,C134,3,160,95,0.05
+SO-1512,2025-11-26,North,Stationery,Notebook 5-pack,Online,C146,10,18,7,0.1
+SO-1534,2025-11-26,East,Stationery,Pen Set Deluxe,Retail Store,C007,10,35,14,0.15
+SO-1483,2025-11-26,West,Electronics,Wireless Earbuds,Partner,C083,1,120,60,0.0
+SO-1510,2025-11-27,South,Stationery,Notebook 5-pack,Retail Store,C018,5,18,7,0.0
+SO-1494,2025-11-27,East,Furniture,Standing Desk,Retail Store,C042,3,540,330,0.05
+SO-1481,2025-11-27,North,Stationery,Pen Set Deluxe,Online,C015,5,35,14,0.0
+SO-1542,2025-11-28,South,Stationery,Notebook 5-pack,Partner,C039,5,18,7,0.0
+SO-1553,2025-12-01,North,Furniture,Bookshelf,Retail Store,C010,1,160,95,0.05
+SO-1579,2025-12-01,West,Stationery,Notebook 5-pack,Retail Store,C168,5,18,7,0.15
+SO-1582,2025-12-01,East,Electronics,Smart Watch,Online,C028,1,250,150,0.0
+SO-1605,2025-12-01,North,Electronics,Smart Watch,Partner,C153,1,250,150,0.0
+SO-1617,2025-12-01,North,Furniture,Ergonomic Chair,Online,C046,1,320,190,0.0
+SO-1615,2025-12-01,West,Stationery,Notebook 5-pack,Online,C027,4,18,7,0.0
+SO-1561,2025-12-01,North,Stationery,Notebook 5-pack,Online,C131,10,18,7,0.0
+SO-1571,2025-12-02,North,Electronics,Laptop Pro 14,Partner,C135,1,1200,840,0.15
+SO-1563,2025-12-02,West,Electronics,Wireless Earbuds,Partner,C093,1,120,60,0.15
+SO-1550,2025-12-03,South,Stationery,Notebook 5-pack,Retail Store,C135,5,18,7,0.0
+SO-1578,2025-12-04,North,Stationery,Pen Set Deluxe,Online,C143,2,35,14,0.1
+SO-1555,2025-12-04,East,Stationery,Notebook 5-pack,Online,C098,2,18,7,0.0
+SO-1568,2025-12-05,North,Stationery,Notebook 5-pack,Partner,C124,4,18,7,0.1
+SO-1588,2025-12-06,South,Stationery,Notebook 5-pack,Retail Store,C083,2,18,7,0.1
+SO-1583,2025-12-06,North,Furniture,Standing Desk,Retail Store,C049,2,540,330,0.0
+SO-1559,2025-12-07,South,Stationery,Notebook 5-pack,Online,C042,4,18,7,0.0
+SO-1592,2025-12-07,East,Electronics,Wireless Earbuds,Partner,C034,1,120,60,0.15
+SO-1576,2025-12-09,East,Electronics,Laptop Pro 14,Online,C061,1,1200,840,0.0
+SO-1612,2025-12-09,North,Furniture,Bookshelf,Retail Store,C096,1,160,95,0.1
+SO-1597,2025-12-09,East,Electronics,Wireless Earbuds,Online,C139,1,120,60,0.0
+SO-1609,2025-12-11,North,Electronics,Smart Watch,Retail Store,C136,1,250,150,0.05
+SO-1548,2025-12-11,North,Stationery,Notebook 5-pack,Online,C064,4,18,7,0.0
+SO-1564,2025-12-11,North,Furniture,Ergonomic Chair,Retail Store,C012,1,320,190,0.0
+SO-1590,2025-12-11,North,Stationery,Pen Set Deluxe,Retail Store,C132,4,35,14,0.0
+SO-1598,2025-12-12,East,Stationery,Notebook 5-pack,Retail Store,C061,4,18,7,0.1
+SO-1589,2025-12-13,West,Furniture,Ergonomic Chair,Retail Store,C071,3,320,190,0.05
+SO-1604,2025-12-13,East,Electronics,Laptop Pro 14,Online,C150,1,1200,840,0.0
+SO-1547,2025-12-14,North,Stationery,Pen Set Deluxe,Online,C096,2,35,14,0.0
+SO-1551,2025-12-14,West,Stationery,Pen Set Deluxe,Online,C049,5,35,14,0.0
+SO-1600,2025-12-14,West,Stationery,Pen Set Deluxe,Online,C065,5,35,14,0.0
+SO-1557,2025-12-14,East,Stationery,Notebook 5-pack,Retail Store,C108,5,18,7,0.0
+SO-1608,2025-12-14,North,Furniture,Bookshelf,Online,C055,2,160,95,0.15
+SO-1573,2025-12-14,South,Stationery,Notebook 5-pack,Retail Store,C099,10,18,7,0.0
+SO-1603,2025-12-15,North,Electronics,Wireless Earbuds,Online,C132,1,120,60,0.0
+SO-1577,2025-12-15,South,Furniture,Ergonomic Chair,Partner,C115,3,320,190,0.0
+SO-1580,2025-12-15,West,Stationery,Pen Set Deluxe,Partner,C085,2,35,14,0.1
+SO-1614,2025-12-17,North,Electronics,Wireless Earbuds,Partner,C138,1,120,60,0.1
+SO-1558,2025-12-17,North,Stationery,Notebook 5-pack,Online,C051,5,18,7,0.1
+SO-1610,2025-12-18,North,Stationery,Notebook 5-pack,Online,C062,2,18,7,0.15
+SO-1616,2025-12-18,East,Stationery,Notebook 5-pack,Partner,C176,10,18,7,0.0
+SO-1618,2025-12-18,West,Electronics,Laptop Pro 14,Online,C116,1,1200,840,0.15
+SO-1556,2025-12-18,North,Electronics,Wireless Earbuds,Retail Store,C003,1,120,60,0.0
+SO-1560,2025-12-18,East,Furniture,Standing Desk,Online,C061,1,540,330,0.0
+SO-1586,2025-12-19,North,Stationery,Pen Set Deluxe,Retail Store,C142,10,35,14,0.05
+SO-1572,2025-12-19,East,Stationery,Notebook 5-pack,Retail Store,C159,5,18,7,0.0
+SO-1594,2025-12-19,East,Furniture,Bookshelf,Partner,C137,2,160,95,0.0
+SO-1611,2025-12-20,East,Stationery,Pen Set Deluxe,Online,C030,2,35,14,0.05
+SO-1601,2025-12-20,West,Stationery,Pen Set Deluxe,Partner,C166,10,35,14,0.0
+SO-1554,2025-12-21,East,Electronics,Wireless Earbuds,Retail Store,C013,3,120,60,0.15
+SO-1593,2025-12-21,East,Stationery,Pen Set Deluxe,Retail Store,C144,5,35,14,0.05
+SO-1596,2025-12-22,East,Electronics,Laptop Pro 14,Online,C074,1,1200,840,0.15
+SO-1569,2025-12-22,South,Furniture,Ergonomic Chair,Online,C008,3,320,190,0.15
+SO-1549,2025-12-23,North,Stationery,Pen Set Deluxe,Retail Store,C079,4,35,14,0.0
+SO-1562,2025-12-24,South,Stationery,Notebook 5-pack,Partner,C068,4,18,7,0.05
+SO-1566,2025-12-24,North,Electronics,Wireless Earbuds,Online,C117,1,120,60,0.0
+SO-1546,2025-12-25,North,Electronics,Wireless Earbuds,Online,C110,1,120,60,0.05
+SO-1606,2025-12-25,South,Stationery,Pen Set Deluxe,Retail Store,C092,5,35,14,0.0
+SO-1602,2025-12-25,North,Furniture,Bookshelf,Retail Store,C050,3,160,95,0.0
+SO-1581,2025-12-25,East,Stationery,Notebook 5-pack,Online,C169,5,18,7,0.0
+SO-1585,2025-12-25,North,Furniture,Ergonomic Chair,Partner,C118,3,320,190,0.15
+SO-1599,2025-12-26,East,Stationery,Notebook 5-pack,Online,C098,5,18,7,0.05
+SO-1607,2025-12-26,West,Stationery,Notebook 5-pack,Retail Store,C130,4,18,7,0.0
+SO-1552,2025-12-26,North,Furniture,Ergonomic Chair,Partner,C055,1,320,190,0.15
+SO-1613,2025-12-26,North,Furniture,Standing Desk,Partner,C050,2,540,330,0.0
+SO-1567,2025-12-27,East,Furniture,Ergonomic Chair,Retail Store,C043,2,320,190,0.0
+SO-1570,2025-12-27,West,Stationery,Notebook 5-pack,Online,C106,10,18,7,0.05
+SO-1591,2025-12-27,East,Stationery,Notebook 5-pack,Partner,C162,5,18,7,0.0
+SO-1574,2025-12-27,North,Stationery,Notebook 5-pack,Partner,C130,2,18,7,0.05
+SO-1587,2025-12-27,East,Furniture,Bookshelf,Partner,C178,3,160,95,0.1
+SO-1565,2025-12-28,South,Electronics,Wireless Earbuds,Partner,C160,1,120,60,0.0
+SO-1595,2025-12-28,East,Furniture,Ergonomic Chair,Online,C038,1,320,190,0.0
+SO-1584,2025-12-28,West,Furniture,Ergonomic Chair,Online,C087,2,320,190,0.0
+SO-1544,2025-12-28,South,Stationery,Notebook 5-pack,Retail Store,C046,2,18,7,0.0
+SO-1575,2025-12-28,North,Furniture,Standing Desk,Online,C062,1,540,330,0.0
